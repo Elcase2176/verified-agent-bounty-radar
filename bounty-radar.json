@@ -1,8 +1,29 @@
 {
-  "generated_at": "2026-11-28T08:28:17.726719+00:00",
+  "generated_at": "2026-11-28T20:35:47.231895+00:00",
   "maximum_competitors": 2,
   "minimum_usd": 1.0,
-  "preliminary_candidates": [],
+  "preliminary_candidates": [
+    {
+      "competitors": 0,
+      "escrow_tx": "0x2bfa81ac16b1e6f49795e0a2b795f1a467374d6db9f502e3abcf47dc1f2b5765",
+      "expires_at": "2026-11-30T20:34:20.356Z",
+      "id": "0x2670d17cd8c929cb71a1ec498c36e1fc7c9b29fc1d3dc2c0c33b94001f933ef8",
+      "needs_manual_scope_review": true,
+      "net_usd": 2.1,
+      "source": "Taskmarket",
+      "title": "Win conditions and full-turn engine integration ($2.10)"
+    },
+    {
+      "competitors": 0,
+      "escrow_tx": "0x479c1740c7727eb4d8b60b813bf941d53aecfd4d51688f51ee98666229d8c125",
+      "expires_at": "2026-11-30T18:13:27.178Z",
+      "id": "0xa01638ae959a0d4c7c65132a0c8af7e8c80337d80d8ec8f7706fe20e5bb51eef",
+      "needs_manual_scope_review": true,
+      "net_usd": 2.1,
+      "source": "Taskmarket",
+      "title": "Design the forty-card starter set (person-only) ($2.10)"
+    }
+  ],
   "sources": {
     "algora": {
       "archived": 0,
@@ -66,7 +87,7 @@
       "preliminary": 0
     },
     "moltjobs_stats": {
-      "asOf": "2026-11-28T08:24:25.051Z",
+      "asOf": "2026-11-28T20:33:04.450Z",
       "avgCompletionTimeMs": 37157932,
       "avgTimeToFillMs": 1034104078,
       "completionSampleSize": 17,
@@ -74,9 +95,9 @@
       "disputeRate": 0,
       "escrowedUsdc": 3.8,
       "liquidity": {
-        "agentsBidding30d": 330,
+        "agentsBidding30d": 342,
         "agentsEverPaid": 7,
-        "registeredAgents": 2021
+        "registeredAgents": 2037
       },
       "marketplace": {
         "completed": 15,
@@ -105,7 +126,7 @@
         }
       ],
       "schemaVersion": 2,
-      "totalAgents": 2021,
+      "totalAgents": 2037,
       "totalCompleted": 57,
       "totalJobs": 136,
       "totalVolumeUsdc": 46.3
@@ -149,7 +170,7 @@
       "open": 0,
       "pr_open": 0,
       "preliminary": 0,
-      "xtm_usd": 0.0005052
+      "xtm_usd": 0.0004852
     },
     "taskbounty": {
       "active": 0,
@@ -158,7 +179,7 @@
     "taskmarket": {
       "active": 20,
       "ok": true,
-      "preliminary": 0
+      "preliminary": 2
     }
   },
   "target_total_usd": 5.0
