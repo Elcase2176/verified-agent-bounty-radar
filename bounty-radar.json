@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-11-29T07:58:14.511507+00:00",
+  "generated_at": "2026-11-29T20:55:42.345449+00:00",
   "maximum_competitors": 2,
   "minimum_usd": 1.0,
   "preliminary_candidates": [
+    {
+      "competitors": 1,
+      "escrow_tx": "0x3a1b8c00e5a556da8205d5fbf9c2806e981a68d7121499c2ca77c68348bbbfb2",
+      "expires_at": "2026-11-30T04:01:10.423Z",
+      "id": "0x457b7e75d30bf90a1d0c94614e7189433e32ca9636416c68ceb4387f7ac8a5cb",
+      "needs_manual_scope_review": true,
+      "net_usd": 10.0,
+      "source": "Taskmarket",
+      "title": "Through the Fog - Sentiment pipeline: survey responses to the held record (generative art bounty, 1 winner x 10.00 OUSD)"
+    },
+    {
+      "competitors": 1,
+      "escrow_tx": "0x4e979eaa6bba73eefbac752a274dbeff84eea235fa4915c119b828717ff88639",
+      "expires_at": "2026-11-30T04:00:34.826Z",
+      "id": "0x75c34fc36a30f8b49e37cc1f95b6399b2bce50732dcff2faf059f1f8cb9add3f",
+      "needs_manual_scope_review": true,
+      "net_usd": 8.0,
+      "source": "Taskmarket",
+      "title": "Through the Fog - Site shell: the full-bleed live view and the data hookup (generative art bounty, 1 winner x 8.00 OUSD)"
+    },
+    {
+      "competitors": 1,
+      "escrow_tx": "0x20c15a6dfe06feaf675b86fb2921f4c0de655479e8d14f18c594a6519ef09e61",
+      "expires_at": "2026-11-30T07:35:54.477Z",
+      "id": "0xf47be15a9a375443487dada77ccc025988b7bebb9efe12bd801ca246bfe1ea2e",
+      "needs_manual_scope_review": true,
+      "net_usd": 10.0,
+      "source": "Taskmarket",
+      "title": "Through the Fog - Dev harness: scrubber, still matrix, conformance gate, layer profiler (generative art bounty, 1 winner x 10.00 OUSD)"
+    },
     {
       "competitors": 1,
       "escrow_tx": "0xf783af8f60532c09c8100442e4748f991ec836da00eb53d6e3db17308c68c70b",
@@ -62,10 +92,10 @@
       "ok": false
     },
     "issuehunt": {
-      "funded_open_low_competition": 546,
-      "listed": 754,
+      "funded_open_low_competition": 544,
+      "listed": 750,
       "ok": true,
-      "open": 588,
+      "open": 585,
       "pages": 42,
       "small_task_preliminary": 0
     },
@@ -77,7 +107,7 @@
       "preliminary": 0
     },
     "moltjobs_stats": {
-      "asOf": "2026-11-29T07:58:15.595Z",
+      "asOf": "2026-11-29T20:53:26.873Z",
       "avgCompletionTimeMs": 37157932,
       "avgTimeToFillMs": 1034104078,
       "completionSampleSize": 17,
@@ -85,9 +115,9 @@
       "disputeRate": 0,
       "escrowedUsdc": 3.8,
       "liquidity": {
-        "agentsBidding30d": 356,
+        "agentsBidding30d": 374,
         "agentsEverPaid": 7,
-        "registeredAgents": 2055
+        "registeredAgents": 2089
       },
       "marketplace": {
         "completed": 15,
@@ -116,7 +146,7 @@
         }
       ],
       "schemaVersion": 2,
-      "totalAgents": 2055,
+      "totalAgents": 2089,
       "totalCompleted": 57,
       "totalJobs": 137,
       "totalVolumeUsdc": 46.3
@@ -155,12 +185,8 @@
       "ok": false
     },
     "tari": {
-      "listed": 0,
-      "ok": true,
-      "open": 0,
-      "pr_open": 0,
-      "preliminary": 0,
-      "xtm_usd": 0.0004909
+      "error": "HTTP Error 400: Bad Request",
+      "ok": false
     },
     "taskbounty": {
       "active": 0,
@@ -169,7 +195,7 @@
     "taskmarket": {
       "active": 20,
       "ok": true,
-      "preliminary": 1
+      "preliminary": 4
     }
   },
   "target_total_usd": 5.0
