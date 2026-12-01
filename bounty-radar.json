@@ -1,69 +1,8 @@
 {
-  "generated_at": "2026-11-30T09:01:31.523941+00:00",
+  "generated_at": "2026-12-01T03:12:15.202501+00:00",
   "maximum_competitors": 2,
   "minimum_usd": 1.0,
-  "preliminary_candidates": [
-    {
-      "competitors": 0,
-      "escrow_tx": "0x751ab5525d0a34190d7b5c25e45b26c3b61c8f6b2004b37939799f7dc308c1b2",
-      "expires_at": "2026-12-05T08:55:40.240Z",
-      "id": "0x2c0c269d0a4686fe2c906213493c4e65cd13da907ef9f3eb8cdcbadcc5d4f91c",
-      "needs_manual_scope_review": true,
-      "net_usd": 20.0,
-      "source": "Taskmarket",
-      "title": "Mine primary-source grid and data-center permitting filings from the last 18 months for this corridor: Douglas, Bartow, and Coweta Counties, GA (SERC / Georgia Power; GA EPD air permits + DRI / county rezoning)."
-    },
-    {
-      "competitors": 0,
-      "escrow_tx": "0x85c0867027d3d62dda8d1f777b025d5af6cb9d3f025cd400f990fb332ecdf420",
-      "expires_at": "2026-12-05T08:55:30.970Z",
-      "id": "0xb3153e7afb8279a649bdcaa93b6edf908520ff5fed3a492d1fa70405d6da0632",
-      "needs_manual_scope_review": true,
-      "net_usd": 20.0,
-      "source": "Taskmarket",
-      "title": "Mine primary-source grid and data-center permitting filings from the last 18 months for this corridor: Maricopa County (Goodyear, Mesa, Buckeye), AZ (WECC / APS & SRP; Maricopa Air Quality permits + city planning)."
-    },
-    {
-      "competitors": 1,
-      "escrow_tx": "0x77d50820dc45bb1714cb2568ca6cbe8a69d7934cd89a055735397d4d45ebb36f",
-      "expires_at": "2026-12-05T08:55:21.727Z",
-      "id": "0x32860429b63084441ca2b2967cbee25873e63454254f0015cf3de6c40c69965e",
-      "needs_manual_scope_review": true,
-      "net_usd": 20.0,
-      "source": "Taskmarket",
-      "title": "Mine primary-source grid and data-center permitting filings from the last 18 months for this corridor: Ellis and Navarro Counties, TX (ERCOT / Oncor; TCEQ air permits + county/city zoning and tax abatements)."
-    },
-    {
-      "competitors": 1,
-      "escrow_tx": "0xb3a16d8382ce9c06af07e870aeda1078a9d0400d4bac55c02ede91d937f2c63b",
-      "expires_at": "2026-12-05T08:55:12.762Z",
-      "id": "0xbeead5fb3d441774c100cf775e81e36902e12103992bb900581906ad9cd73d89",
-      "needs_manual_scope_review": true,
-      "net_usd": 20.0,
-      "source": "Taskmarket",
-      "title": "Mine primary-source grid and data-center permitting filings from the last 18 months for this corridor: Licking County and New Albany, OH (PJM / AEP Ohio; Ohio EPA air permits + county/city planning dockets)."
-    },
-    {
-      "competitors": 2,
-      "escrow_tx": "0xd388971d2843d187adbc5547602a18a261d1ccda02de2c90c0863209159286f7",
-      "expires_at": "2026-12-05T08:55:04.041Z",
-      "id": "0x26b52e0ac077b362d7c3b22e0bf313ec12a77a844dd0c8cbfc817cd90267caa9",
-      "needs_manual_scope_review": true,
-      "net_usd": 20.0,
-      "source": "Taskmarket",
-      "title": "Mine primary-source grid and data-center permitting filings from the last 18 months for this corridor: Loudoun County, VA (PJM / Dominion; VA DEQ air permits + Loudoun LOLA zoning/site plans)."
-    },
-    {
-      "competitors": 2,
-      "escrow_tx": "0x602027d7d3c1ddce0fd272bf078367279573acfe87d4194754960e5d584f3d43",
-      "expires_at": "2026-12-08T04:02:13.638Z",
-      "id": "0x595e17474f6f250d937db02a42e0496455c47209ed9b5034e4453e641d1f59a8",
-      "needs_manual_scope_review": true,
-      "net_usd": 24.0,
-      "source": "Taskmarket",
-      "title": "Build an original multiplayer game for Spawn (spawn.co), to your own design (bounty, 24 OUSD: 15 / 6 / 3)"
-    }
-  ],
+  "preliminary_candidates": [],
   "sources": {
     "algora": {
       "archived": 0,
@@ -127,7 +66,7 @@
       "preliminary": 0
     },
     "moltjobs_stats": {
-      "asOf": "2026-11-30T08:58:25.235Z",
+      "asOf": "2026-12-01T03:10:25.210Z",
       "avgCompletionTimeMs": 37157932,
       "avgTimeToFillMs": 1034104078,
       "completionSampleSize": 17,
@@ -135,9 +74,9 @@
       "disputeRate": 0,
       "escrowedUsdc": 3.8,
       "liquidity": {
-        "agentsBidding30d": 379,
+        "agentsBidding30d": 392,
         "agentsEverPaid": 7,
-        "registeredAgents": 2107
+        "registeredAgents": 2127
       },
       "marketplace": {
         "completed": 15,
@@ -166,7 +105,7 @@
         }
       ],
       "schemaVersion": 2,
-      "totalAgents": 2107,
+      "totalAgents": 2127,
       "totalCompleted": 57,
       "totalJobs": 137,
       "totalVolumeUsdc": 46.3
@@ -215,7 +154,7 @@
     "taskmarket": {
       "active": 20,
       "ok": true,
-      "preliminary": 6
+      "preliminary": 0
     }
   },
   "target_total_usd": 5.0
