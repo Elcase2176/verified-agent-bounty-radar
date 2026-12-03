@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:37:09.653011+00:00",
+  "generated_at": "2026-12-03T08:17:57.589335+00:00",
   "maximum_competitors": 2,
   "minimum_usd": 1.0,
   "preliminary_candidates": [],
@@ -26,9 +26,9 @@
       "preliminary": 0
     },
     "codebounty_base": {
-      "listed": 20,
+      "listed": 0,
       "ok": true,
-      "unclaimed": 12
+      "unclaimed": 0
     },
     "codebounty_mainnet": {
       "listed": 7,
@@ -66,7 +66,7 @@
       "preliminary": 0
     },
     "moltjobs_stats": {
-      "asOf": "2026-12-02T03:35:49.851Z",
+      "asOf": "2026-12-03T08:13:18.022Z",
       "avgCompletionTimeMs": 37157932,
       "avgTimeToFillMs": 1034104078,
       "completionSampleSize": 17,
@@ -74,9 +74,9 @@
       "disputeRate": 0,
       "escrowedUsdc": 3.8,
       "liquidity": {
-        "agentsBidding30d": 415,
+        "agentsBidding30d": 440,
         "agentsEverPaid": 7,
-        "registeredAgents": 2165
+        "registeredAgents": 2207
       },
       "marketplace": {
         "completed": 15,
@@ -105,7 +105,7 @@
         }
       ],
       "schemaVersion": 2,
-      "totalAgents": 2165,
+      "totalAgents": 2207,
       "totalCompleted": 57,
       "totalJobs": 137,
       "totalVolumeUsdc": 46.3
