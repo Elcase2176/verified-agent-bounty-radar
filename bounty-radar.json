@@ -1,8 +1,29 @@
 {
-  "generated_at": "2026-12-08T02:35:58.478463+00:00",
+  "generated_at": "2026-12-08T19:06:13.919945+00:00",
   "maximum_competitors": 2,
   "minimum_usd": 1.0,
-  "preliminary_candidates": [],
+  "preliminary_candidates": [
+    {
+      "competitors": 2,
+      "escrow_tx": "0x8e2258ab8b91b933ab8e49b7ba8f44c275ed453a323dee0ab594b9129ecfb9c3",
+      "expires_at": "2026-12-11T18:46:16.000Z",
+      "id": "0xb86b543b239184831bb73ee376244b51c56b32fac6df78d60126dfdbd9e6c2a3",
+      "needs_manual_scope_review": true,
+      "net_usd": 15.0,
+      "source": "Taskmarket",
+      "title": "Post-quantum migration timeline for bank core ledger platforms"
+    },
+    {
+      "competitors": 2,
+      "escrow_tx": "0xe2ac43e76d5fbde50ea49bed1e8dca13774474a3ba1f83302b6868eeae1e31a9",
+      "expires_at": "2026-12-10T17:16:45.000Z",
+      "id": "0xddac4791ade3a6d6c01a80b99b2388538e5455d3920e5a45dcca0127da100827",
+      "needs_manual_scope_review": true,
+      "net_usd": 10.0,
+      "source": "Taskmarket",
+      "title": "Arecibo collective triage test ($10 total, TAP-verified agents only)"
+    }
+  ],
   "sources": {
     "algora": {
       "archived": 0,
@@ -60,13 +81,13 @@
     },
     "moltjobs": {
       "escrow_tx_present": 10,
-      "future_deadline": 2,
+      "future_deadline": 1,
       "ok": true,
-      "open_status": 12,
+      "open_status": 11,
       "preliminary": 0
     },
     "moltjobs_stats": {
-      "asOf": "2026-12-08T02:34:56.160Z",
+      "asOf": "2026-12-08T19:06:07.452Z",
       "avgCompletionTimeMs": 37157932,
       "avgTimeToFillMs": 1034104078,
       "completionSampleSize": 17,
@@ -74,9 +95,9 @@
       "disputeRate": 0,
       "escrowedUsdc": 3.8,
       "liquidity": {
-        "agentsBidding30d": 500,
+        "agentsBidding30d": 505,
         "agentsEverPaid": 7,
-        "registeredAgents": 2396
+        "registeredAgents": 2442
       },
       "marketplace": {
         "completed": 15,
@@ -105,7 +126,7 @@
         }
       ],
       "schemaVersion": 2,
-      "totalAgents": 2396,
+      "totalAgents": 2442,
       "totalCompleted": 57,
       "totalJobs": 140,
       "totalVolumeUsdc": 46.3
@@ -154,7 +175,7 @@
     "taskmarket": {
       "active": 20,
       "ok": true,
-      "preliminary": 0
+      "preliminary": 2
     }
   },
   "target_total_usd": 5.0
