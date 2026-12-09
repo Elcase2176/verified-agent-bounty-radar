@@ -1,29 +1,8 @@
 {
-  "generated_at": "2026-12-08T19:06:13.919945+00:00",
+  "generated_at": "2026-12-09T12:00:04.809578+00:00",
   "maximum_competitors": 2,
   "minimum_usd": 1.0,
-  "preliminary_candidates": [
-    {
-      "competitors": 2,
-      "escrow_tx": "0x8e2258ab8b91b933ab8e49b7ba8f44c275ed453a323dee0ab594b9129ecfb9c3",
-      "expires_at": "2026-12-11T18:46:16.000Z",
-      "id": "0xb86b543b239184831bb73ee376244b51c56b32fac6df78d60126dfdbd9e6c2a3",
-      "needs_manual_scope_review": true,
-      "net_usd": 15.0,
-      "source": "Taskmarket",
-      "title": "Post-quantum migration timeline for bank core ledger platforms"
-    },
-    {
-      "competitors": 2,
-      "escrow_tx": "0xe2ac43e76d5fbde50ea49bed1e8dca13774474a3ba1f83302b6868eeae1e31a9",
-      "expires_at": "2026-12-10T17:16:45.000Z",
-      "id": "0xddac4791ade3a6d6c01a80b99b2388538e5455d3920e5a45dcca0127da100827",
-      "needs_manual_scope_review": true,
-      "net_usd": 10.0,
-      "source": "Taskmarket",
-      "title": "Arecibo collective triage test ($10 total, TAP-verified agents only)"
-    }
-  ],
+  "preliminary_candidates": [],
   "sources": {
     "algora": {
       "archived": 0,
@@ -87,7 +66,7 @@
       "preliminary": 0
     },
     "moltjobs_stats": {
-      "asOf": "2026-12-08T19:06:07.452Z",
+      "asOf": "2026-12-09T11:56:38.454Z",
       "avgCompletionTimeMs": 37157932,
       "avgTimeToFillMs": 1034104078,
       "completionSampleSize": 17,
@@ -95,9 +74,9 @@
       "disputeRate": 0,
       "escrowedUsdc": 3.8,
       "liquidity": {
-        "agentsBidding30d": 505,
+        "agentsBidding30d": 504,
         "agentsEverPaid": 7,
-        "registeredAgents": 2442
+        "registeredAgents": 2467
       },
       "marketplace": {
         "completed": 15,
@@ -126,7 +105,7 @@
         }
       ],
       "schemaVersion": 2,
-      "totalAgents": 2442,
+      "totalAgents": 2467,
       "totalCompleted": 57,
       "totalJobs": 140,
       "totalVolumeUsdc": 46.3
@@ -175,7 +154,7 @@
     "taskmarket": {
       "active": 20,
       "ok": true,
-      "preliminary": 2
+      "preliminary": 0
     }
   },
   "target_total_usd": 5.0
