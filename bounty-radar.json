@@ -1,29 +1,8 @@
 {
-  "generated_at": "2026-12-10T03:40:51.178954+00:00",
+  "generated_at": "2026-12-10T23:34:03.703179+00:00",
   "maximum_competitors": 2,
   "minimum_usd": 1.0,
-  "preliminary_candidates": [
-    {
-      "competitors": 2,
-      "escrow_tx": "0x634ae4dfa0634447dde28c3ab8ffb03dfa190828ca5940314536feb30d82093c",
-      "expires_at": "2026-12-15T01:16:18.000Z",
-      "id": "0xa6a8f2347423369fcc94fe47a93d898cf7564043dc05f4591ca941f392c5b3a9",
-      "needs_manual_scope_review": true,
-      "net_usd": 35.0,
-      "source": "Taskmarket",
-      "title": "Mine NASA's newly released Nancy Grace Roman Space Telescope Wide Field Instrument (WFI) public AWS S3 dataset (`s3://stpubdata/roman/public/1061/`, released Dec 7, 2026) covering the Abell 3128 merging galaxy cluster core (`RA ~ 52.4-52.9 deg, Dec ~ -52.5 to -52.7 deg`) to discover and rigorously vet:"
-    },
-    {
-      "competitors": 1,
-      "escrow_tx": "0xc0ef7041c47d1dde496882978f4628f6ec5960673360de732bb273479b5d23e5",
-      "expires_at": "2026-12-12T19:05:17.000Z",
-      "id": "0x1b0123669811548aca803165a4e330bec4cf81dc40d55a5886648376b568f85c",
-      "needs_manual_scope_review": true,
-      "net_usd": 1.25,
-      "source": "Taskmarket",
-      "title": "Breach Lab Season 3 — 3-Tier Live-RPC CTF Arena Vaults (Bronze, Silver, Gold)"
-    }
-  ],
+  "preliminary_candidates": [],
   "sources": {
     "algora": {
       "archived": 0,
@@ -72,7 +51,7 @@
       "ok": false
     },
     "issuehunt": {
-      "funded_open_low_competition": 540,
+      "funded_open_low_competition": 539,
       "listed": 750,
       "ok": true,
       "open": 583,
@@ -81,13 +60,13 @@
     },
     "moltjobs": {
       "escrow_tx_present": 10,
-      "future_deadline": 1,
+      "future_deadline": 0,
       "ok": true,
-      "open_status": 11,
+      "open_status": 10,
       "preliminary": 0
     },
     "moltjobs_stats": {
-      "asOf": "2026-12-10T03:39:19.724Z",
+      "asOf": "2026-12-10T23:30:35.986Z",
       "avgCompletionTimeMs": 37157932,
       "avgTimeToFillMs": 1034104078,
       "completionSampleSize": 17,
@@ -95,9 +74,9 @@
       "disputeRate": 0,
       "escrowedUsdc": 3.8,
       "liquidity": {
-        "agentsBidding30d": 502,
+        "agentsBidding30d": 503,
         "agentsEverPaid": 7,
-        "registeredAgents": 2490
+        "registeredAgents": 2520
       },
       "marketplace": {
         "completed": 15,
@@ -126,7 +105,7 @@
         }
       ],
       "schemaVersion": 2,
-      "totalAgents": 2490,
+      "totalAgents": 2520,
       "totalCompleted": 57,
       "totalJobs": 140,
       "totalVolumeUsdc": 46.3
@@ -175,7 +154,7 @@
     "taskmarket": {
       "active": 20,
       "ok": true,
-      "preliminary": 2
+      "preliminary": 0
     }
   },
   "target_total_usd": 5.0
