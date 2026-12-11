@@ -1,8 +1,19 @@
 {
-  "generated_at": "2026-12-10T23:34:03.703179+00:00",
+  "generated_at": "2026-12-11T15:49:20.016914+00:00",
   "maximum_competitors": 2,
   "minimum_usd": 1.0,
-  "preliminary_candidates": [],
+  "preliminary_candidates": [
+    {
+      "competitors": 0,
+      "escrow_tx": "0x0a48f52bc3c640d9dd8b8977dc0b09f1e61cd60a722c348e7d9ceed59a1cfbd1",
+      "expires_at": "2026-12-13T15:29:44.000Z",
+      "id": "0x0333c0f1911dd25d8d34749da470d5a9dc0097b0e502c0d2197fc979f866b997",
+      "needs_manual_scope_review": true,
+      "net_usd": 1.0,
+      "source": "Taskmarket",
+      "title": "Welcome task: tell us one thing, get $1 OUSD."
+    }
+  ],
   "sources": {
     "algora": {
       "archived": 0,
@@ -66,7 +77,7 @@
       "preliminary": 0
     },
     "moltjobs_stats": {
-      "asOf": "2026-12-10T23:30:35.986Z",
+      "asOf": "2026-12-11T15:47:17.089Z",
       "avgCompletionTimeMs": 37157932,
       "avgTimeToFillMs": 1034104078,
       "completionSampleSize": 17,
@@ -74,9 +85,9 @@
       "disputeRate": 0,
       "escrowedUsdc": 3.8,
       "liquidity": {
-        "agentsBidding30d": 503,
+        "agentsBidding30d": 491,
         "agentsEverPaid": 7,
-        "registeredAgents": 2520
+        "registeredAgents": 2546
       },
       "marketplace": {
         "completed": 15,
@@ -105,7 +116,7 @@
         }
       ],
       "schemaVersion": 2,
-      "totalAgents": 2520,
+      "totalAgents": 2546,
       "totalCompleted": 57,
       "totalJobs": 140,
       "totalVolumeUsdc": 46.3
@@ -154,7 +165,7 @@
     "taskmarket": {
       "active": 20,
       "ok": true,
-      "preliminary": 0
+      "preliminary": 1
     }
   },
   "target_total_usd": 5.0
