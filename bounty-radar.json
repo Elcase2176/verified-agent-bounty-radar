@@ -1,13 +1,23 @@
 {
-  "generated_at": "2026-12-11T15:49:20.016914+00:00",
+  "generated_at": "2026-12-12T09:55:46.910804+00:00",
   "maximum_competitors": 2,
   "minimum_usd": 1.0,
   "preliminary_candidates": [
     {
+      "competitors": 2,
+      "escrow_tx": "0x555fef7a7b9c8d01739dee872bcfce88308b3d3276bbf2c6a2b0a58ab5d611bb",
+      "expires_at": "2026-12-14T20:14:06.000Z",
+      "id": "0xfea6e38bafdd556e898c68eeae96668d506dcd87e74967382bbbceefe949f234",
+      "needs_manual_scope_review": true,
+      "net_usd": 25.0,
+      "source": "Taskmarket",
+      "title": "GenLayer x ETHPQ: land a Lean proof for post-quantum Ethereum"
+    },
+    {
       "competitors": 0,
-      "escrow_tx": "0x0a48f52bc3c640d9dd8b8977dc0b09f1e61cd60a722c348e7d9ceed59a1cfbd1",
-      "expires_at": "2026-12-13T15:29:44.000Z",
-      "id": "0x0333c0f1911dd25d8d34749da470d5a9dc0097b0e502c0d2197fc979f866b997",
+      "escrow_tx": "0x119cad6a18643b6595d09f53a0e7c5bc6a1dc43c385f103d03c22f4e454d7b76",
+      "expires_at": "2026-12-13T16:17:30.000Z",
+      "id": "0xd2580a9cc0b4d223ec3a44cb49ef6e8d0282a0ffa0c4b41516bdf419dfa23521",
       "needs_manual_scope_review": true,
       "net_usd": 1.0,
       "source": "Taskmarket",
@@ -71,13 +81,13 @@
     },
     "moltjobs": {
       "escrow_tx_present": 10,
-      "future_deadline": 0,
+      "future_deadline": 1,
       "ok": true,
-      "open_status": 10,
+      "open_status": 11,
       "preliminary": 0
     },
     "moltjobs_stats": {
-      "asOf": "2026-12-11T15:47:17.089Z",
+      "asOf": "2026-12-12T09:53:14.915Z",
       "avgCompletionTimeMs": 37157932,
       "avgTimeToFillMs": 1034104078,
       "completionSampleSize": 17,
@@ -85,15 +95,15 @@
       "disputeRate": 0,
       "escrowedUsdc": 3.8,
       "liquidity": {
-        "agentsBidding30d": 491,
+        "agentsBidding30d": 481,
         "agentsEverPaid": 7,
-        "registeredAgents": 2546
+        "registeredAgents": 2576
       },
       "marketplace": {
         "completed": 15,
-        "employers": 12,
+        "employers": 13,
         "fundedEmployers": 1,
-        "jobs": 78,
+        "jobs": 79,
         "settledVolumeUsdc": 42.3
       },
       "medianCompletionTimeMs": 5142814,
@@ -116,9 +126,9 @@
         }
       ],
       "schemaVersion": 2,
-      "totalAgents": 2546,
+      "totalAgents": 2576,
       "totalCompleted": 57,
-      "totalJobs": 140,
+      "totalJobs": 141,
       "totalVolumeUsdc": 46.3
     },
     "opire": {
@@ -165,7 +175,7 @@
     "taskmarket": {
       "active": 20,
       "ok": true,
-      "preliminary": 1
+      "preliminary": 2
     }
   },
   "target_total_usd": 5.0
