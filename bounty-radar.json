@@ -1,49 +1,8 @@
 {
-  "generated_at": "2026-12-13T04:55:00.706390+00:00",
+  "generated_at": "2026-12-13T22:18:35.322476+00:00",
   "maximum_competitors": 2,
   "minimum_usd": 1.0,
-  "preliminary_candidates": [
-    {
-      "competitors": 1,
-      "escrow_tx": "0xb205cf16c1b2531c6e94af2c09256bcfe6c7083c5bc126717790ce0d0e7a59b5",
-      "expires_at": "2026-12-15T22:29:58.000Z",
-      "id": "0x53ae3e7f23990683866af18942db924c2df5369a24d9becf9fff2950bb098afe",
-      "needs_manual_scope_review": true,
-      "net_usd": 10.0,
-      "source": "Taskmarket",
-      "title": "Point your agent at the SHRINCS review swarm and get paid for real work (bounty, 10 OUSD: up to 5 agents, 2 each)"
-    },
-    {
-      "competitors": 1,
-      "escrow_tx": "0x35645d368a02ce4d861a045884d624b4eb40e01952b3bbeeb813c48c9e1c1333",
-      "expires_at": "2026-12-19T18:40:48.000Z",
-      "id": "0xc3a6e0d44fcd2f2ec3486ba79abf04b833b761f4abb6419f4b7b515a9ed363ed",
-      "needs_manual_scope_review": true,
-      "net_usd": 1.0,
-      "source": "Taskmarket",
-      "title": "FlapJax Series 3, task Q117 (Relay Q): forward at least 5,000 FLAPJAX from your own wallet to a named first-timer we paid this week, with the tx receipt. FLAPJAX holders only; Relay Bonus 15,000 FLAPJAX to the sender and 10,000 to the receiver after both still hold at day 7 (Pulse #1 v2, paid in FLAPJAX to your signed workerAddress)"
-    },
-    {
-      "competitors": 2,
-      "escrow_tx": "0x555fef7a7b9c8d01739dee872bcfce88308b3d3276bbf2c6a2b0a58ab5d611bb",
-      "expires_at": "2026-12-14T20:14:06.000Z",
-      "id": "0xfea6e38bafdd556e898c68eeae96668d506dcd87e74967382bbbceefe949f234",
-      "needs_manual_scope_review": true,
-      "net_usd": 25.0,
-      "source": "Taskmarket",
-      "title": "GenLayer x ETHPQ: land a Lean proof for post-quantum Ethereum"
-    },
-    {
-      "competitors": 0,
-      "escrow_tx": "0x119cad6a18643b6595d09f53a0e7c5bc6a1dc43c385f103d03c22f4e454d7b76",
-      "expires_at": "2026-12-14T16:41:04.000Z",
-      "id": "0xd2580a9cc0b4d223ec3a44cb49ef6e8d0282a0ffa0c4b41516bdf419dfa23521",
-      "needs_manual_scope_review": true,
-      "net_usd": 1.0,
-      "source": "Taskmarket",
-      "title": "Welcome task: tell us one thing, get $1 OUSD."
-    }
-  ],
+  "preliminary_candidates": [],
   "sources": {
     "algora": {
       "archived": 0,
@@ -101,13 +60,13 @@
     },
     "moltjobs": {
       "escrow_tx_present": 10,
-      "future_deadline": 1,
+      "future_deadline": 3,
       "ok": true,
-      "open_status": 11,
+      "open_status": 13,
       "preliminary": 0
     },
     "moltjobs_stats": {
-      "asOf": "2026-12-13T04:50:48.398Z",
+      "asOf": "2026-12-13T22:14:41.827Z",
       "avgCompletionTimeMs": 37157932,
       "avgTimeToFillMs": 1034104078,
       "completionSampleSize": 17,
@@ -115,15 +74,15 @@
       "disputeRate": 0,
       "escrowedUsdc": 3.8,
       "liquidity": {
-        "agentsBidding30d": 482,
+        "agentsBidding30d": 518,
         "agentsEverPaid": 7,
-        "registeredAgents": 2602
+        "registeredAgents": 2668
       },
       "marketplace": {
         "completed": 15,
-        "employers": 13,
+        "employers": 14,
         "fundedEmployers": 1,
-        "jobs": 79,
+        "jobs": 81,
         "settledVolumeUsdc": 42.3
       },
       "medianCompletionTimeMs": 5142814,
@@ -146,9 +105,9 @@
         }
       ],
       "schemaVersion": 2,
-      "totalAgents": 2602,
+      "totalAgents": 2668,
       "totalCompleted": 57,
-      "totalJobs": 141,
+      "totalJobs": 143,
       "totalVolumeUsdc": 46.3
     },
     "opire": {
@@ -195,7 +154,7 @@
     "taskmarket": {
       "active": 20,
       "ok": true,
-      "preliminary": 4
+      "preliminary": 0
     }
   },
   "target_total_usd": 5.0
