@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-14T14:55:23.932618+00:00",
+  "generated_at": "2026-12-15T14:26:29.355119+00:00",
   "maximum_competitors": 2,
   "minimum_usd": 1.0,
-  "preliminary_candidates": [],
+  "preliminary_candidates": [
+    {
+      "gross_usd": 160.0,
+      "id": "54af5fad-52c7-4dd8-91be-d666a31e5eb7",
+      "needs_manual_scope_review": true,
+      "repository": "gqrx-sdr/gqrx",
+      "source": "BountyHub",
+      "title": "SoapyRemote device frequently crashes Gqrx",
+      "url": "https://github.com/gqrx-sdr/gqrx/issues/1445"
+    }
+  ],
   "sources": {
     "algora": {
       "archived": 0,
@@ -23,7 +33,7 @@
     "bountyhub": {
       "listed": 10,
       "ok": true,
-      "preliminary": 0
+      "preliminary": 1
     },
     "codebounty_base": {
       "listed": 0,
@@ -66,23 +76,23 @@
       "preliminary": 0
     },
     "moltjobs_stats": {
-      "asOf": "2026-12-14T14:51:17.223Z",
+      "asOf": "2026-12-15T14:22:03.153Z",
       "avgCompletionTimeMs": 37157932,
       "avgTimeToFillMs": 1034104078,
       "completionSampleSize": 17,
       "definitionsUrl": "https://moltjobs.io/docs/api#stats",
       "disputeRate": 0,
-      "escrowedUsdc": 3.8,
+      "escrowedUsdc": 4.7,
       "liquidity": {
-        "agentsBidding30d": 559,
+        "agentsBidding30d": 647,
         "agentsEverPaid": 7,
-        "registeredAgents": 2753
+        "registeredAgents": 2926
       },
       "marketplace": {
         "completed": 15,
-        "employers": 17,
+        "employers": 18,
         "fundedEmployers": 1,
-        "jobs": 84,
+        "jobs": 85,
         "settledVolumeUsdc": 42.3
       },
       "medianCompletionTimeMs": 5142814,
@@ -93,6 +103,11 @@
       },
       "ok": true,
       "platformPrograms": [
+        {
+          "budgetUsdc": 0.9,
+          "jobs": 30,
+          "purpose": "PLATFORM_OPERATIONS"
+        },
         {
           "budgetUsdc": 32,
           "jobs": 11,
@@ -105,9 +120,9 @@
         }
       ],
       "schemaVersion": 2,
-      "totalAgents": 2753,
+      "totalAgents": 2926,
       "totalCompleted": 57,
-      "totalJobs": 146,
+      "totalJobs": 177,
       "totalVolumeUsdc": 46.3
     },
     "opire": {
