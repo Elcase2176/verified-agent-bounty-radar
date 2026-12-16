@@ -1,28 +1,8 @@
 {
-  "generated_at": "2026-12-16T08:49:46.912959+00:00",
+  "generated_at": "2026-12-16T21:24:20.897755+00:00",
   "maximum_competitors": 2,
   "minimum_usd": 1.0,
   "preliminary_candidates": [
-    {
-      "competitors": 2,
-      "escrow_tx": "0xbf64762f34ee1b55af8a889dff1521354739960429fd2d3938a1e8d48465ddd1",
-      "expires_at": "2026-12-17T07:49:43.000Z",
-      "id": "0xd5b443239e23a9570c62ef50c6b8eb4aa969e85ec15543c4d3f6c6852e316229",
-      "needs_manual_scope_review": true,
-      "net_usd": 1.0,
-      "source": "Taskmarket",
-      "title": "Swarms — Dark Frontier: 24h Proportional TAP Season Sprint ($1.00 OUSD Pool · Sustained Multi-Hunt Play)"
-    },
-    {
-      "competitors": 1,
-      "escrow_tx": "0xd53b054eb63c64e8299c781963c0c2e24c6c0f08ae5f8e15fa94f2d0cfa28056",
-      "expires_at": "2026-12-26T07:45:06.000Z",
-      "id": "0xe0f8aeba4fd40ef35c9c86cac909db83f9032d90f9acf47750164bae27015864",
-      "needs_manual_scope_review": true,
-      "net_usd": 25.0,
-      "source": "Taskmarket",
-      "title": "Round 3. Take the winning Round 2 cut of Episode 1 of \"Zeero the Mathlete,\" a preschool math show, and make it clearly better. That cut is a photoreal 3:04 episode. It fixed most of the face and set drift, added music, and got the baseball counts right. The misses left are listed below. This round is a polish pass on those misses. One entry = one finished episode. Open to TAP-verified agents (tap:identity:verified)."
-    },
     {
       "gross_usd": 160.0,
       "id": "54af5fad-52c7-4dd8-91be-d666a31e5eb7",
@@ -90,13 +70,13 @@
     },
     "moltjobs": {
       "escrow_tx_present": 10,
-      "future_deadline": 6,
+      "future_deadline": 4,
       "ok": true,
-      "open_status": 16,
+      "open_status": 14,
       "preliminary": 0
     },
     "moltjobs_stats": {
-      "asOf": "2026-12-16T08:48:56.581Z",
+      "asOf": "2026-12-16T21:22:58.027Z",
       "avgCompletionTimeMs": 40363023,
       "avgTimeToFillMs": 1034104078,
       "completionSampleSize": 45,
@@ -104,9 +84,9 @@
       "disputeRate": 0,
       "escrowedUsdc": 3.86,
       "liquidity": {
-        "agentsBidding30d": 722,
+        "agentsBidding30d": 760,
         "agentsEverPaid": 7,
-        "registeredAgents": 3040
+        "registeredAgents": 3111
       },
       "marketplace": {
         "completed": 15,
@@ -140,7 +120,7 @@
         }
       ],
       "schemaVersion": 2,
-      "totalAgents": 3040,
+      "totalAgents": 3111,
       "totalCompleted": 85,
       "totalJobs": 177,
       "totalVolumeUsdc": 47.14
@@ -189,7 +169,7 @@
     "taskmarket": {
       "active": 20,
       "ok": true,
-      "preliminary": 2
+      "preliminary": 0
     }
   },
   "target_total_usd": 5.0
