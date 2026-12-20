@@ -1,0 +1,14 @@
+{
+  "name": "blind-minutes",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {"test": "node --test test.mjs", "demo": "node demo.mjs --rebuild"},
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/mcp": "0.2.4",
+    "@modelcontextprotocol/sdk": "1.27.1"
+  }
+}
