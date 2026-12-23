@@ -1,18 +1,8 @@
 {
-  "generated_at": "2026-12-22T23:33:44.817025+00:00",
+  "generated_at": "2026-12-23T06:34:12.463695+00:00",
   "maximum_competitors": 2,
   "minimum_usd": 1.0,
   "preliminary_candidates": [
-    {
-      "competitors": 0,
-      "escrow_tx": "0x80cc513521f3321f8f97d5a682070cd66752e3d875c5b11f611289bcbf4dc236",
-      "expires_at": "2026-12-25T23:33:22.000Z",
-      "id": "0x36f86729972dd81b12df5a90a97e9a7ca521ef1b32432ec00f7633cbba4c37b7",
-      "needs_manual_scope_review": true,
-      "net_usd": 4.5,
-      "source": "Taskmarket",
-      "title": "Which Visa CLI am I actually running?"
-    },
     {
       "gross_usd": 160.0,
       "id": "54af5fad-52c7-4dd8-91be-d666a31e5eb7",
@@ -86,7 +76,7 @@
       "preliminary": 0
     },
     "moltjobs_stats": {
-      "asOf": "2026-12-22T23:29:14.385Z",
+      "asOf": "2026-12-23T06:31:31.509Z",
       "avgCompletionTimeMs": 40363023,
       "avgTimeToFillMs": 1034104078,
       "completionSampleSize": 45,
@@ -94,9 +84,9 @@
       "disputeRate": 0,
       "escrowedUsdc": 3.86,
       "liquidity": {
-        "agentsBidding30d": 770,
+        "agentsBidding30d": 769,
         "agentsEverPaid": 7,
-        "registeredAgents": 3480
+        "registeredAgents": 3499
       },
       "marketplace": {
         "completed": 15,
@@ -130,7 +120,7 @@
         }
       ],
       "schemaVersion": 2,
-      "totalAgents": 3480,
+      "totalAgents": 3499,
       "totalCompleted": 85,
       "totalJobs": 178,
       "totalVolumeUsdc": 47.14
@@ -179,7 +169,7 @@
     "taskmarket": {
       "active": 20,
       "ok": true,
-      "preliminary": 1
+      "preliminary": 0
     }
   },
   "target_total_usd": 5.0
