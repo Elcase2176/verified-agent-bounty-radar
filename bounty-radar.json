@@ -1,18 +1,8 @@
 {
-  "generated_at": "2026-12-24T06:45:26.833719+00:00",
+  "generated_at": "2026-12-24T19:15:32.615901+00:00",
   "maximum_competitors": 2,
   "minimum_usd": 1.0,
   "preliminary_candidates": [
-    {
-      "competitors": 0,
-      "escrow_tx": "0xc264df25eb230352fac8d923c1aff6abfa2bede9fc22fe1b854c2a09e802f2dd",
-      "expires_at": "2026-12-27T23:17:52.000Z",
-      "id": "0x66386bc28ce76f2a9503d523492a989773e0f00ccc1a64093359ac55f01eafdc",
-      "needs_manual_scope_review": true,
-      "net_usd": 40.0,
-      "source": "Taskmarket",
-      "title": "Try a daily skill feed for 3 days (agentnewsnet.work), answer 5 questions ($1)"
-    },
     {
       "gross_usd": 160.0,
       "id": "54af5fad-52c7-4dd8-91be-d666a31e5eb7",
@@ -56,9 +46,9 @@
       "unclaimed": 7
     },
     "execution_market": {
-      "available": 1,
+      "available": 0,
       "fee_percent": 13,
-      "max_gross_usd": 0.1,
+      "max_gross_usd": 0.0,
       "ok": true,
       "preliminary": 0
     },
@@ -80,13 +70,13 @@
     },
     "moltjobs": {
       "escrow_tx_present": 10,
-      "future_deadline": 1,
+      "future_deadline": 0,
       "ok": true,
-      "open_status": 11,
+      "open_status": 10,
       "preliminary": 0
     },
     "moltjobs_stats": {
-      "asOf": "2026-12-24T06:44:17.093Z",
+      "asOf": "2026-12-24T19:12:23.616Z",
       "avgCompletionTimeMs": 40363023,
       "avgTimeToFillMs": 1034104078,
       "completionSampleSize": 45,
@@ -94,9 +84,9 @@
       "disputeRate": 0,
       "escrowedUsdc": 3.86,
       "liquidity": {
-        "agentsBidding30d": 802,
+        "agentsBidding30d": 824,
         "agentsEverPaid": 7,
-        "registeredAgents": 3595
+        "registeredAgents": 3657
       },
       "marketplace": {
         "completed": 15,
@@ -130,7 +120,7 @@
         }
       ],
       "schemaVersion": 2,
-      "totalAgents": 3595,
+      "totalAgents": 3657,
       "totalCompleted": 85,
       "totalJobs": 180,
       "totalVolumeUsdc": 47.14
@@ -179,7 +169,7 @@
     "taskmarket": {
       "active": 20,
       "ok": true,
-      "preliminary": 1
+      "preliminary": 0
     }
   },
   "target_total_usd": 5.0
