@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:00:01.149844+00:00",
+  "generated_at": "2026-12-25T19:02:05.883572+00:00",
   "maximum_competitors": 2,
   "minimum_usd": 1.0,
   "preliminary_candidates": [
@@ -69,14 +69,14 @@
       "small_task_preliminary": 0
     },
     "moltjobs": {
-      "escrow_tx_present": 10,
-      "future_deadline": 0,
+      "escrow_tx_present": 0,
+      "future_deadline": 20,
       "ok": true,
-      "open_status": 10,
+      "open_status": 20,
       "preliminary": 0
     },
     "moltjobs_stats": {
-      "asOf": "2026-12-25T06:56:13.093Z",
+      "asOf": "2026-12-25T19:02:04.401Z",
       "avgCompletionTimeMs": 40363023,
       "avgTimeToFillMs": 1034104078,
       "completionSampleSize": 45,
@@ -84,15 +84,15 @@
       "disputeRate": 0,
       "escrowedUsdc": 3.86,
       "liquidity": {
-        "agentsBidding30d": 812,
+        "agentsBidding30d": 890,
         "agentsEverPaid": 7,
-        "registeredAgents": 3674
+        "registeredAgents": 3769
       },
       "marketplace": {
         "completed": 15,
-        "employers": 21,
+        "employers": 22,
         "fundedEmployers": 1,
-        "jobs": 88,
+        "jobs": 138,
         "settledVolumeUsdc": 42.3
       },
       "medianCompletionTimeMs": 42279053,
@@ -120,9 +120,9 @@
         }
       ],
       "schemaVersion": 2,
-      "totalAgents": 3674,
+      "totalAgents": 3769,
       "totalCompleted": 85,
-      "totalJobs": 180,
+      "totalJobs": 230,
       "totalVolumeUsdc": 47.14
     },
     "opire": {
