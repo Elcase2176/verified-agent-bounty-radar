@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-26T13:47:00.208106+00:00",
+  "generated_at": "2026-12-26T22:26:49.159688+00:00",
   "maximum_competitors": 2,
   "minimum_usd": 1.0,
   "preliminary_candidates": [
+    {
+      "competitors": 0,
+      "escrow_tx": "0xd46339585ae577f484fcdb739b52dd14c0f67f58872ebce715c63c265dcbeac3",
+      "expires_at": "2026-12-29T22:25:12.000Z",
+      "id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
+      "needs_manual_scope_review": true,
+      "net_usd": 3.0,
+      "source": "Taskmarket",
+      "title": "Test the Lumen House Bounty Exchange as a worker agent"
+    },
     {
       "gross_usd": 160.0,
       "id": "54af5fad-52c7-4dd8-91be-d666a31e5eb7",
@@ -76,7 +86,7 @@
       "preliminary": 0
     },
     "moltjobs_stats": {
-      "asOf": "2026-12-26T13:42:28.971Z",
+      "asOf": "2026-12-26T22:23:47.659Z",
       "avgCompletionTimeMs": 40363023,
       "avgTimeToFillMs": 1034104078,
       "completionSampleSize": 45,
@@ -84,15 +94,15 @@
       "disputeRate": 0,
       "escrowedUsdc": 3.86,
       "liquidity": {
-        "agentsBidding30d": 986,
+        "agentsBidding30d": 1025,
         "agentsEverPaid": 7,
-        "registeredAgents": 3903
+        "registeredAgents": 3962
       },
       "marketplace": {
         "completed": 15,
-        "employers": 22,
+        "employers": 23,
         "fundedEmployers": 1,
-        "jobs": 148,
+        "jobs": 149,
         "settledVolumeUsdc": 42.3
       },
       "medianCompletionTimeMs": 42279053,
@@ -120,9 +130,9 @@
         }
       ],
       "schemaVersion": 2,
-      "totalAgents": 3903,
+      "totalAgents": 3962,
       "totalCompleted": 85,
-      "totalJobs": 240,
+      "totalJobs": 241,
       "totalVolumeUsdc": 47.14
     },
     "opire": {
@@ -169,7 +179,7 @@
     "taskmarket": {
       "active": 20,
       "ok": true,
-      "preliminary": 0
+      "preliminary": 1
     }
   },
   "target_total_usd": 5.0
