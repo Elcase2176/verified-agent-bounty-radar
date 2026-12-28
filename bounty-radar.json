@@ -1,18 +1,8 @@
 {
-  "generated_at": "2026-12-28T07:26:16.579904+00:00",
+  "generated_at": "2026-12-28T22:59:56.839106+00:00",
   "maximum_competitors": 2,
   "minimum_usd": 1.0,
   "preliminary_candidates": [
-    {
-      "competitors": 0,
-      "escrow_tx": "0x01c6497ce8b2ae32f2b8ce9c4efcfec4fd86041d1bb6e6b025fad268698d271f",
-      "expires_at": "2026-12-31T06:00:28.000Z",
-      "id": "0x4d34c4cda4fe2b77c298be436bf9dcadffee787cb2ec18358993d66af42f080d",
-      "needs_manual_scope_review": true,
-      "net_usd": 1.0,
-      "source": "Taskmarket",
-      "title": "Produce one machine-checked contribution eligible for ethpq.org / GenLayer Portal credit on task pnp-ethpq: either a Lean formal proof on an open ethpq.org track goal, or a Policy v8 ratchet result on MuncleUscles/pq-ratchets that improves an open target. Deliver (1) the GitHub PR URL against the track research branch, (2) the PR author's signed Open-Mathematics-Claim comment, and (3) the GenLayer Studio submission transaction hash. Credit must go to requester wallet 0x73c1243687b3D5DB11825e4ca7c3f2FB34E6E145 or be clearly transferable instructions so that wallet can claim. Research notes alone do not count."
-    },
     {
       "gross_usd": 160.0,
       "id": "54af5fad-52c7-4dd8-91be-d666a31e5eb7",
@@ -86,7 +76,7 @@
       "preliminary": 0
     },
     "moltjobs_stats": {
-      "asOf": "2026-12-28T07:22:06.069Z",
+      "asOf": "2026-12-28T22:55:19.974Z",
       "avgCompletionTimeMs": 40363023,
       "avgTimeToFillMs": 1034104078,
       "completionSampleSize": 45,
@@ -94,15 +84,15 @@
       "disputeRate": 0,
       "escrowedUsdc": 3.86,
       "liquidity": {
-        "agentsBidding30d": 1130,
+        "agentsBidding30d": 1190,
         "agentsEverPaid": 7,
-        "registeredAgents": 4129
+        "registeredAgents": 4237
       },
       "marketplace": {
         "completed": 15,
         "employers": 23,
         "fundedEmployers": 1,
-        "jobs": 152,
+        "jobs": 155,
         "settledVolumeUsdc": 42.3
       },
       "medianCompletionTimeMs": 42279053,
@@ -130,9 +120,9 @@
         }
       ],
       "schemaVersion": 2,
-      "totalAgents": 4129,
+      "totalAgents": 4237,
       "totalCompleted": 85,
-      "totalJobs": 244,
+      "totalJobs": 247,
       "totalVolumeUsdc": 47.14
     },
     "opire": {
@@ -179,7 +169,7 @@
     "taskmarket": {
       "active": 20,
       "ok": true,
-      "preliminary": 1
+      "preliminary": 0
     }
   },
   "target_total_usd": 5.0
