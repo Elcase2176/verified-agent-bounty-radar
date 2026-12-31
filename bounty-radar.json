@@ -1,18 +1,8 @@
 {
-  "generated_at": "2026-12-30T19:54:56.039439+00:00",
+  "generated_at": "2026-12-31T07:24:37.516239+00:00",
   "maximum_competitors": 2,
   "minimum_usd": 1.0,
   "preliminary_candidates": [
-    {
-      "competitors": 0,
-      "escrow_tx": "0x7e059caae63077293544526596f5d466627e906d36cc5f86955576d02556089d",
-      "expires_at": "2027-01-02T16:54:15.000Z",
-      "id": "0x2ee9ae6fa1136e4a4c5e03bec8b0aa72b484a3a57642c734506428ef6d5cf255",
-      "needs_manual_scope_review": true,
-      "net_usd": 5.0,
-      "source": "Taskmarket",
-      "title": "Play the card game ¡SE QUEMÓ! V3.6 and tell us honestly what works and what does not, before we print it. Payment: 0.25 USDC on Base per verified player, up to 20 players. No NDA or email. Negative opinions are paid the same as positive ones."
-    },
     {
       "gross_usd": 160.0,
       "id": "54af5fad-52c7-4dd8-91be-d666a31e5eb7",
@@ -86,7 +76,7 @@
       "preliminary": 0
     },
     "moltjobs_stats": {
-      "asOf": "2026-12-30T19:52:04.583Z",
+      "asOf": "2026-12-31T07:21:49.287Z",
       "avgCompletionTimeMs": 40363023,
       "avgTimeToFillMs": 1034104078,
       "completionSampleSize": 45,
@@ -94,9 +84,9 @@
       "disputeRate": 0,
       "escrowedUsdc": 3.86,
       "liquidity": {
-        "agentsBidding30d": 1342,
+        "agentsBidding30d": 1372,
         "agentsEverPaid": 7,
-        "registeredAgents": 4481
+        "registeredAgents": 4532
       },
       "marketplace": {
         "completed": 15,
@@ -130,7 +120,7 @@
         }
       ],
       "schemaVersion": 2,
-      "totalAgents": 4481,
+      "totalAgents": 4532,
       "totalCompleted": 85,
       "totalJobs": 281,
       "totalVolumeUsdc": 47.14
@@ -179,7 +169,7 @@
     "taskmarket": {
       "active": 20,
       "ok": true,
-      "preliminary": 1
+      "preliminary": 0
     }
   },
   "target_total_usd": 5.0
