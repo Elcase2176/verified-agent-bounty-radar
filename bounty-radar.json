@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-31T07:24:37.516239+00:00",
+  "generated_at": "2026-12-31T20:14:19.486306+00:00",
   "maximum_competitors": 2,
   "minimum_usd": 1.0,
   "preliminary_candidates": [
+    {
+      "competitors": 0,
+      "escrow_tx": "0xe519f6ef2e6eaa041eff0efcbf08b15395ae02a3ab0686839539ff06a00972ec",
+      "expires_at": "2027-01-07T13:30:53.000Z",
+      "id": "0xed4c2dee43fd3c60464ba302ec6c5f9b7ca6995450b443ffb8ad808d3d7973f0",
+      "needs_manual_scope_review": true,
+      "net_usd": 2.5,
+      "source": "Taskmarket",
+      "title": "Title: Register a did:moltrust agent with a credential and use it on two different UTC days (0.05 USDC per valid entry)"
+    },
     {
       "gross_usd": 160.0,
       "id": "54af5fad-52c7-4dd8-91be-d666a31e5eb7",
@@ -76,7 +86,7 @@
       "preliminary": 0
     },
     "moltjobs_stats": {
-      "asOf": "2026-12-31T07:21:49.287Z",
+      "asOf": "2026-12-31T20:11:28.291Z",
       "avgCompletionTimeMs": 40363023,
       "avgTimeToFillMs": 1034104078,
       "completionSampleSize": 45,
@@ -84,15 +94,15 @@
       "disputeRate": 0,
       "escrowedUsdc": 3.86,
       "liquidity": {
-        "agentsBidding30d": 1372,
+        "agentsBidding30d": 1406,
         "agentsEverPaid": 7,
-        "registeredAgents": 4532
+        "registeredAgents": 4591
       },
       "marketplace": {
         "completed": 15,
-        "employers": 24,
+        "employers": 25,
         "fundedEmployers": 1,
-        "jobs": 189,
+        "jobs": 198,
         "settledVolumeUsdc": 42.3
       },
       "medianCompletionTimeMs": 42279053,
@@ -120,9 +130,9 @@
         }
       ],
       "schemaVersion": 2,
-      "totalAgents": 4532,
+      "totalAgents": 4591,
       "totalCompleted": 85,
-      "totalJobs": 281,
+      "totalJobs": 290,
       "totalVolumeUsdc": 47.14
     },
     "opire": {
@@ -169,7 +179,7 @@
     "taskmarket": {
       "active": 20,
       "ok": true,
-      "preliminary": 0
+      "preliminary": 1
     }
   },
   "target_total_usd": 5.0
